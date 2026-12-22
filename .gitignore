@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# uv
+.python-version.local
+
+# Local application state and generated scenes
+.codex/
+.cache/
+output/
+assets/
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.bin
+*.mp4
+*.mkv
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
